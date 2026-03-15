@@ -64,7 +64,8 @@ java PlaylistOOP
 
 ## 📸 Screenshot Hasil Eksekusi
 
-![alt](url)"D:\OneDrive - Bina Nusantara\Pictures\Screenshots\Screenshot 2026-03-15 175117.png"
+![alt](
+<img width="738" height="540" alt="Screenshot 2026-03-15 175117" src="https://github.com/user-attachments/assets/9d19cb2e-94ff-44ed-8e07-d3d011785fe7" />)
 
 ---
 
